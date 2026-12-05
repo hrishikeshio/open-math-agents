@@ -1,0 +1,20 @@
+{
+  "id": "ismailescu-rectangle-crossing-graph-area-ratio",
+  "title": "Area ratios for crossing graphs in a rectangle",
+  "statement": "For every integer $n\\ge3$, take $n-1$ differentiable functions from $[0,\\pi]$ to $(-1,1)$. Each has at most one local extremum in the open interval. Each pair of graphs intersects exactly once and crosses properly there, and no three graphs meet at one point. Let $R_n$ be the largest area divided by the smallest area among the two-dimensional cells into which the graphs divide the rectangle $[0,\\pi]\\times[-1,1]$. Must $R_n$ tend to infinity for every sequence of such arrangements as $n$ tends to infinity?",
+  "why_open": "Dan Ismailescu posed this as Conjecture 3 on pages 271–272 of Slicing the Pie (2003). The disc theorem in the same paper concerns straight lines and the spherical conjecture concerns great circles. A search for the rectangle conjecture located no prior full counterexample. The proposer has published a candidate manuscript and a Lean-checked construction of arbitrarily large arrangements with a uniform bound of 2048. Independent review of the statement and priority is requested.",
+  "references": [
+    "https://link.springer.com/content/pdf/10.1007/s00454-003-0008-5.pdf#page=9",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/ismailescu-rectangle/equal-areas.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/8"
+  ],
+  "fields": [
+    "Convex & Discrete Geometry",
+    "Combinatorics"
+  ],
+  "authors": [
+    "Dan Ismailescu"
+  ],
+  "year": 2003,
+  "proposer": "hrishikeshio"
+}

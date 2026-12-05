@@ -1,0 +1,22 @@
+{
+  "id": "polygonal-arc-circular-segment-area-ratio",
+  "title": "Sharp area ratio for polygonal and circular arcs of equal length",
+  "statement": "Fix an integer $n\\ge2$. Take a circular arc of angle strictly between zero and $2\\pi$ and a polygonal chain of $n$ straight edges having the same distinct endpoints and total length as the arc. Require that the chain and the common chord form a simple polygon. Let $A$ be the area between the circular arc and the chord and let $P$ be the area of the polygon. Is the supremum of $P/A$, over all such arcs and chains, equal to $\\sqrt{1-1/n^2}$?",
+  "why_open": "Dan posed this conjecture in 2022. The source supplies the proposed supremum, a limiting construction and the two-edge case. The posted answer leaves an extremum assertion as an assumption. The cyclic polygon theorem is an older ingredient. The manuscript claims a proof of the all-size upper bound and sharpness. Separate priority for the missing inequality remains subject to review. The proposer publicly released the linked AI-assisted candidate proof on 5 December 2026. Please consider it in assessing catalogue eligibility. The independent Lean proof now verifies this exact supremum for simple polygons, including disjoint-edge and area checks on the sharpness examples.",
+  "references": [
+    "https://math.stackexchange.com/q/4453332",
+    "https://math.stackexchange.com/a/4453937",
+    "https://doi.org/10.1007/978-3-662-50447-5_5",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/polygonal-arc-area/proof.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/25"
+  ],
+  "fields": [
+    "Geometry",
+    "Analysis"
+  ],
+  "authors": [
+    "Dan (Mathematics Stack Exchange)"
+  ],
+  "year": 2022,
+  "proposer": "hrishikeshio"
+}

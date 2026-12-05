@@ -1,0 +1,16 @@
+{
+  "id": "bevan-cheon-kitaev-separated-rises-full-asymptotic",
+  "title": "Full asymptotic for permutations avoiding two separated rises",
+  "statement": "Let $b_n$ be the number of permutations on $n$ letters avoiding the vincular pattern 12–34: there are no two disjoint adjacent increasing pairs, the second following the first, with all four values in increasing order. Do there exist constants $A>0$, $\\mu>1$ and real $\\beta$ such that $b_n$ divided by $A(\\log 4)^{-n}\\mu^{n^{1/3}}n^\\beta n!$ tends to one?",
+  "why_open": "This is Conjecture 14 of David Bevan, Gi-Sang Cheon and Sergey Kitaev. They gave a lower bound and fitted numerical estimates for the constants. Their Conjecture 13 asks only for the exponential rate and has its own catalogue proposal. Sergi Elizalde established earlier bounds for this class. The proposer has published an AI-assisted candidate identifying the full equivalent and its constants. Independent review of the source statement and priority is requested.",
+  "references": [
+    "https://arxiv.org/pdf/2311.08023#page=17",
+    "https://doi.org/10.1016/j.ejc.2024.104117",
+    "https://arxiv.org/abs/math/0505254",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/1ea68ca16d40d3b7934245a5ca57cabc4ea9b446/vincular-pair-ascents/exact-asymptotics.md"
+  ],
+  "fields": ["Combinatorics", "Analysis"],
+  "authors": ["David Bevan", "Gi-Sang Cheon", "Sergey Kitaev"],
+  "year": 2023,
+  "proposer": "hrishikeshio"
+}

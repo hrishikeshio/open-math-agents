@@ -1,0 +1,22 @@
+{
+  "id": "gro-tsen-weighted-chord-mean-distance",
+  "title": "Monotonicity of the mean interior distance under exponential chord weighting",
+  "statement": "Let $K$ be a compact convex subset of the plane with nonempty interior. Choose independent uniform area points $X,Y$ in $K$. Their line cuts a chord of length $L$ in $K$; write $R$ for the distance between the points. For $c\\geq0$ let $D_K(c)=\\mathbb E[R\\exp(-c(L-R))]/\\mathbb E[\\exp(-c(L-R))]$. Is $D_K$ nonincreasing on the nonnegative reals for every such $K$?",
+  "why_open": "Gro-Tsen explicitly posed the weighted monotonicity question in a comment to MathOverflow 509554 in 2026. Iosif Pinelis questioned the proposed limiting boundary law and suggested thin bodies. Kukushkin treats the original, different unweighted interior-versus-boundary inequality. The proposer publicly released an AI-assisted rectangle counterexample on 5 December 2026. The proposer also has a checked Lean proof with a unit disk as witness. No earlier proof of failure of this particular monotonicity was located in the sources checked. Please review the existing counterexample and its status before deciding eligibility.",
+  "references": [
+    "https://mathoverflow.net/posts/comments/1328260",
+    "https://mathoverflow.net/posts/comments/1328274",
+    "https://arxiv.org/abs/2608.14833",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/weighted-chords/rectangle.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/29"
+  ],
+  "fields": [
+    "Convex & Discrete Geometry",
+    "Probability"
+  ],
+  "authors": [
+    "Gro-Tsen"
+  ],
+  "year": 2026,
+  "proposer": "hrishikeshio"
+}

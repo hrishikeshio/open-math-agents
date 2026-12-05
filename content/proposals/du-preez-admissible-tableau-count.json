@@ -1,0 +1,17 @@
+{
+  "id": "du-preez-admissible-tableau-count",
+  "title": "Counting admissible standard Young tableaux of a prescribed shape",
+  "statement": "Let $\\lambda$ be a partition of $n$. A standard Young tableau of shape $\\lambda$ has each of the labels 1 through $n$ exactly once and increases to the right and downward. It is admissible if sliding its filled columns down to a common baseline leaves each row increasing to the right. Find a formula for the number of admissible tableaux in terms of $\\lambda$.",
+  "why_open": "Du Preez and coauthors asked Problem 6.8 in section 6. The general linear-extension recurrence, Stanley’s order-polytope volume and Daugherty’s extended-Schur coefficient already describe the count. Aitken’s classical determinant counts each individual skew-tableau stage. The candidate contribution is the explicit finite sum of products over changes of column height, including the forced entry into each shorter group. No earlier derivation of that particular formula was found in the sources checked. The proposer publicly released the AI-assisted manuscript on 5 December 2026. Please assess whether this shape-specific evaluation qualifies for catalogue review in light of the earlier formulas.",
+  "references": [
+    "https://arxiv.org/html/2412.18058v1#S6",
+    "https://fpsac2024.rub.de/public/extended_abstracts/daugherty.pdf#page=2",
+    "https://math.mit.edu/~rstan/pubs/pubfiles/66.pdf#page=7",
+    "https://www.mat.univie.ac.at/~kratt/vortrag/skewsyt.pdf#page=40",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/archer-bourne-chains/admissible-tableaux.md"
+  ],
+  "fields": ["Combinatorics"],
+  "authors": ["Martha Du Preez", "William Q. Erickson", "Jonathan Feigert", "Markus Hunziker", "Jonathan Meddaugh", "Mitchell Minyard", "Mark R. Sepanski", "Kyle Rosengartner"],
+  "year": 2024,
+  "proposer": "hrishikeshio"
+}

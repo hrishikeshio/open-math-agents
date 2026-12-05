@@ -1,0 +1,22 @@
+{
+  "id": "nguyen-gupta-small-generalized-dirichlet-mixtures",
+  "title": "Few-component identifiability of generalized Dirichlet and Beta–Liouville mixtures",
+  "statement": "Let $J\\geq3$. A generalized Dirichlet law on the open simplex of $J$ shares is obtained by taking independent beta fractions of the successive remaining sticks, with positive shape parameters. For a Beta–Liouville law let the sum of the first $J-1$ shares have a beta law, and independently let their relative shares have a Dirichlet law, again with positive parameters. For each family, are all finite mixtures with fewer than $J$ distinct components identifiable? Here this means that two such mixtures with strictly positive weights summing to one can have the same probability law only when the component parameters and weights agree up to relabeling.",
+  "why_open": "Remark 25 of Nguyen and Gupta (2026) asks whether the small-component identifiability theorem for ordinary Dirichlet mixtures extends to these families. Their paper already proves unrestricted nonidentifiability. Scalar beta splitting is classical and is given, with attribution, in Appendix 2 of Simone. The proposer released an AI-assisted candidate proof on 5 December 2026: two different two-component mixtures already coincide for J=3 in both families. The scalar identity follows from the older splitting identity; the deduction for these two proposed generalizations is the specific claim for review. A local Lean formalization verifies the explicit counterexamples. Please take the public proof and this prior work into account when deciding eligibility.",
+  "references": [
+    "https://arxiv.org/html/2603.21914v1#S5",
+    "https://doi.org/10.1007/s11749-022-00800-7",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/eea9853ae2fad8bfddd5ee91fb53ba772f3fe8d9/formalizations/36",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/nested-dirichlet/mixture-identifiability.md"
+  ],
+  "fields": [
+    "Probability",
+    "Measure & Integration"
+  ],
+  "authors": [
+    "Hien Duy Nguyen",
+    "Mayetri Gupta"
+  ],
+  "year": 2026,
+  "proposer": "hrishikeshio"
+}

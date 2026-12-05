@@ -1,0 +1,24 @@
+{
+  "id": "adin-elizalde-gessel-roichman-peaks-of-a-fixed-cycle-shuffle",
+  "title": "Interior peaks in shuffles of two copies of a fixed cycle",
+  "statement": "Fix a positive integer n and an n-cycle σ on {1,…,n}. For each partition of {1,…,2n} into two n-element sets, put a copy of σ on each set by the increasing relabeling, and form their disjoint product. Count each resulting permutation only once. For a permutation written in one-line notation, an interior peak is a position i strictly between the endpoints with π(i−1)<π(i)>π(i+1). Determine the distribution of the number of interior peaks in this fixed-cycle shuffle class, in relation to the ordinary interleavings of the one-line word of σ with its copy shifted by n. Both words keep their internal order in an ordinary interleaving.",
+  "why_open": "Adin, Elizalde, Gessel and Roichman ask in section 5 for analogues of their Theorem 1.12 and name the number of peaks. Their Lemma 4.1 already gives the descent identity underlying the deduction. Gessel and Zhuang's earlier ordinary-shuffle results treat one side of the comparison, and their cycle-type formula aggregates over a whole conjugacy class. The proposer has released a candidate answer for each prescribed peak set and has formalized that result in Lean. Independent review of the fixed-input distinction, prior work and exact formal target is requested.",
+  "references": [
+    "https://arxiv.org/html/2611.15723v1#S5",
+    "https://arxiv.org/html/2611.15723v1#S4.Lemmatheorem1",
+    "https://arxiv.org/abs/1706.00750",
+    "https://arxiv.org/abs/2001.00654",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/archer-bourne-chains/cycle-shuffle-peaks.md"
+  ],
+  "fields": [
+    "Combinatorics"
+  ],
+  "authors": [
+    "Ron M. Adin",
+    "Sergi Elizalde",
+    "Ira M. Gessel",
+    "Yuval Roichman"
+  ],
+  "year": 2026,
+  "proposer": "hrishikeshio"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "du-preez-count-cycle-colorings-admissible-tableau",
+  "title": "Counting prescribed cycle colorings of an admissible Young tableau",
+  "statement": "Given a partition $\\lambda$ of $n$, an admissible standard Young tableau $Q$ of shape $\\lambda$, and a cycle type $\\alpha$ partitioning $n$, determine the number of $\\alpha$-colorings of $Q^{\\uparrow}$ in Definition 4.1 of the cited paper. Here $Q^{\\uparrow}$ reverses the entries of each column, and admissibility means its rows increase. Assign one named color per part of $\\alpha$, using a color exactly as many times as the value of its part. In each color delete boxes of other colors, keep columns in order, reserve the bottom box of each nonlast occupied column with at least two boxes, read the remaining boxes topmost then bottommost alternately within each column from left to right, then read the reserves from right to left and close the cycle. Move each input along its arrow to form the output tableau. Count assignments for which that output increases across rows and down columns.",
+  "why_open": "Du Preez and coauthors ask Problem 6.9 for the canonical tableau and, more generally, every admissible tableau. Their construction determines the cycles of a specified assignment. Their existence results do not give a formula for the number of admissible assignments for arbitrary shape, cycle type, and input tableau. The checked column recurrence counts the color assignments for arbitrary admissible inputs. The separate factorial conversion accounts for repeated part sizes and fixed points. The proposal requests independent scope and priority review.",
+  "references": [
+    "https://arxiv.org/html/2412.18058v1#S6",
+    "https://arxiv.org/html/2412.18058v1#S3",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/archer-bourne-chains/admissible-tableau-coloring-transfer.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/14"
+  ],
+  "fields": [
+    "Combinatorics"
+  ],
+  "authors": [
+    "Martha Du Preez",
+    "William Q. Erickson",
+    "Jonathan Feigert",
+    "Markus Hunziker",
+    "Jonathan Meddaugh",
+    "Mitchell Minyard",
+    "Mark R. Sepanski",
+    "Kyle Rosengartner"
+  ],
+  "year": 2024,
+  "proposer": "hrishikeshio"
+}

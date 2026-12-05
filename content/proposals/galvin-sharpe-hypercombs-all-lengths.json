@@ -1,0 +1,23 @@
+{
+  "id": "galvin-sharpe-hypercombs-all-lengths",
+  "title": "Eliminating the unimodality gap for uniform linear hypercombs at all lengths",
+  "statement": "Take integers $n\\ge1$ and $\\ell\\ge3$. Form a spine with $\\ell$-element edges $E_1,\\ldots,E_n$ in order; adjacent edges meet in one vertex and every other pair is disjoint. Choose a joint at each consecutive intersection and one additional distinct vertex at each end. For $n=1$ choose two distinct vertices of its sole edge. Add a new $\\ell$-element edge at each of these $n+1$ joints, meeting the old vertices only at its joint, and using otherwise disjoint new vertices. Let $c_k$ count the $k$-vertex subsets meeting every edge in at most one vertex. Is $(c_k)$ unimodal for every $n,\\ell$?",
+  "why_open": "Galvin and Sharpe, Question 1.10(4), ask whether the exceptional range in their hypercomb theorem can be shortened or removed. Their Note 1.9 records a gap in an earlier claimed proof. A September 2026 preprint establishes strict log-concavity for all sufficiently long hypercombs at each fixed uniformity. The linked proof in Lean establishes strict log-concavity and unimodality at every positive length for uniformity at least three. Please review the all-length result and its priority.",
+  "references": [
+    "https://ajc.maths.uq.edu.au/pdf/94/ajc_v94_p093.pdf#page=7",
+    "https://arxiv.org/abs/2409.15555",
+    "https://aixiv.science/abs/aixiv.260910.000002",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/hypercomb-independence/log-concavity.md",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/main/formalizations/23/Hypercomb.lean"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Graph Theory"
+  ],
+  "authors": [
+    "David Galvin",
+    "Courtney Sharpe"
+  ],
+  "year": 2026,
+  "proposer": "hrishikeshio"
+}

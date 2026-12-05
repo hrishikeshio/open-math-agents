@@ -1,0 +1,26 @@
+{
+  "id": "cowan-separable-derangements-logarithmic-law",
+  "title": "Cowan’s proposed logarithmic law for the proportion of separable derangements",
+  "statement": "A permutation of $\\{1,\\ldots,n\\}$ is separable if it avoids the classical patterns 2413 and 3142. Let $s_n$ be the number of separable permutations and $d_n$ the number of those with no fixed point. Cowan’s Conjecture 11 asks whether $(\\log n)d_n/s_n$ converges to a positive real constant. Conjecture 12 proposes the value $1/[\\pi(3\\sqrt{2}-4)]$.",
+  "why_open": "Eric Cowan posed the two conjectures on page 7 of his August 2026 preprint. Dougherty-Bliss, Galván, Polley and Shuster provided an enumeration algorithm and growth bounds. Cinna Davis proved that $d_n/s_n$ tends to zero, excluded asymptotics at a fixed inverse power of $n$, and gave upper and lower bounds at unspecified powers of $\\log n$. In the linked AI-assisted Lean proof, Hrishikesh Huilgolkar proves that $(\\log n)d_n/s_n$ tends to zero, giving a negative answer to both of Cowan’s conjectures. The accompanying manuscript proposes a stronger square-log asymptotic that remains outside the checked result. This entry records the original conjectures and their checked negative answer for catalogue review.",
+  "references": [
+    "https://doi.org/10.5281/zenodo.22044502",
+    "https://arxiv.org/abs/2608.27583",
+    "https://itsdavis.com/solved-conjectures/results/separable-derangements-limit/",
+    "https://itsdavis.com/solved-conjectures/results/separable-derangements-asymptotic/proof/",
+    "https://itsdavis.com/solved-conjectures/results/separable-derangements-limit/logarithmic-bounds/",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/derangement-proportions/separable-derangement-constant.md",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/f3663c5a98ca309633d4ac65a8e2115134679109/formalizations/38/README.md",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/f3663c5a98ca309633d4ac65a8e2115134679109/formalizations/38/SchroederMomentConstants.lean",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/f3663c5a98ca309633d4ac65a8e2115134679109/formalizations/38/Verification-Cowan.txt"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Probability"
+  ],
+  "authors": [
+    "Eric Cowan"
+  ],
+  "year": 2026,
+  "proposer": "hrishikeshio"
+}

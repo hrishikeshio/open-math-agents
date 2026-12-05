@@ -1,0 +1,20 @@
+{
+  "id": "vatter-attainable-derangement-limits",
+  "title": "Attainable limiting derangement proportions in permutation classes",
+  "statement": "An infinite permutation class is a collection of finite permutations closed under taking patterns, obtained by deleting entries and preserving their relative order. Let $C_n$ be its slice of length $n$, and let $r_n$ be the proportion of $C_n$ having no fixed points. Which real numbers in $[0,1]$ occur as $\\lim_{n\\to\\infty} r_n$ for some infinite permutation class for which this limit exists?",
+  "why_open": "Vincent Vatter asks this in the first follow-up after Question 4.3 in the journal paper. The numbered question instead asks which classes have a limit. Vatter credits Wenlin Zhang and Haobo Ma with attaining the values k/(k+1); a separate TrureTuring note proves the absence of a largest attainable value below one and explicitly leaves the full range open. On 5 December 2026 the proposer publicly released an AI-assisted manuscript. The complete Lean proof now gives every real limit in the interval for actual hereditary permutation classes with members at every length. No independent proof of the entire range was verified in the sources checked. Please assess this public candidate in reviewing eligibility.",
+  "references": [
+    "https://dmtcs.episciences.org/en/articles/17543/download#page=18",
+    "https://arxiv.org/abs/2602.16355",
+    "https://www.trureturing.org/research/vatter-largest-derangement-limit-below-one/",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/derangement-proportions/all-real-limits.md"
+  ],
+  "fields": [
+    "Combinatorics"
+  ],
+  "authors": [
+    "Vincent Vatter"
+  ],
+  "year": 2026,
+  "proposer": "hrishikeshio"
+}

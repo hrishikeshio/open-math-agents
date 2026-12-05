@@ -1,0 +1,24 @@
+{
+  "id": "common-map-von-mises-rigidity",
+  "title": "A single measurable map preserving the positive-concentration von Mises family",
+  "statement": "Let $S^1$ be the unit circle and let $P_u$ have density proportional to $\\exp(u\\cdot x)$ relative to normalized arclength for every nonzero vector $u\\in\\mathbb R^2$. Is the following equivalence true for every Borel measurable function $T:S^1\\to S^1$? The condition that each nonzero $u$ has a nonzero $v$ with $T_*P_u=P_v$ is equivalent to the existence of a single rotation or reflection agreeing with $T$ arclength-almost everywhere.",
+  "why_open": "Igor asked for the transformations preserving the family in 2014. Whuber gave a quantile transport for a specified pair of laws and numerical evidence for the common-map classification. The existing catalogue entry mo-173099 lets the map vary with the input concentration. This proposal concerns one fixed map for the entire family. The proposer has an AI-assisted Lean proof for arbitrary Borel measurable maps and requests independent review of the exact question and priority. No earlier complete classification under these hypotheses was found in the sources checked.",
+  "references": [
+    "https://mathoverflow.net/q/173099",
+    "https://stats.stackexchange.com/questions/105905/",
+    "https://github.com/lefttosolve2/open-math-agents/pull/123513",
+    "https://www.ism.ac.jp/editsec/aism/pdf/044_1_0045.pdf",
+    "https://doi.org/10.1198/jasa.2009.tm08313",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/von-mises-transformations/circle.md",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/52e6a12d2bb159f1787eda085e3c390f6e0097ea/formalizations/30/VonMisesPreservers.lean"
+  ],
+  "fields": [
+    "Probability",
+    "Measure & Integration"
+  ],
+  "authors": [
+    "Igor (MathOverflow)"
+  ],
+  "year": 2014,
+  "proposer": "hrishikeshio"
+}

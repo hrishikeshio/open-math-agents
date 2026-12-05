@@ -1,0 +1,23 @@
+{
+  "id": "addona-wagon-wilf-last-intersection-cutoff",
+  "title": "The eventual cutoff for the two-coin contest",
+  "statement": "For $j,n\\ge1$, let $q_j=(1-\\sqrt{j/(j+1)})/2$ and $p_{j,n}=q_j+1/(2n+2j-1)$. Write $F(m;q,p)$ for the probability that an independent binomial random variable with $m$ trials and parameter $q$ is strictly larger than an independent binomial random variable with $m$ trials and parameter $p$. Let $N(j)$ be the smallest positive integer for which, for every $n\\ge N(j)$, $F(n+2j;q_j,p_{j,n})\\lt F(n+2j-1;q_j,p_{j,n})$. Determine the growth of $N(j)$ and the exact value of $N(1)$.",
+  "why_open": "Addona, Wagon and Wilf proved eventuality but asked for estimates and the value at one in their open-problems paragraph. They also gave a tentative quadratic upper bound. A search located no earlier complete determination of this cutoff. The linked AI-assisted manuscript of 5 December 2026 claims the exact cutoff for all j, including exceptions to the tentative bound. The authors' separate Legendre-ratio question is outside this proposal. Lean checks the explicitly requested first cutoff and a counterexample to the proposed bound. The general cutoff remains under formalization.",
+  "references": [
+    "https://arxiv.org/pdf/1002.1763#page=38",
+    "https://arxiv.org/abs/1002.1763",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/binomial-comparison/eventual-cutoff.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/32"
+  ],
+  "fields": [
+    "Probability",
+    "Combinatorics"
+  ],
+  "authors": [
+    "Vince Addona",
+    "Stan Wagon",
+    "Herbert S. Wilf"
+  ],
+  "year": 2010,
+  "proposer": "hrishikeshio"
+}

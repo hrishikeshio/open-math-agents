@@ -1,0 +1,20 @@
+{
+  "id": "archer-geary-unrestricted-square-321",
+  "title": "Counting 312-avoiding permutations whose squares avoid 321",
+  "statement": "For every integer $n\\ge0$, let $a_n$ be the number of permutations $\\pi$ of $\\{1,\\ldots,n\\}$ that avoid the classical pattern 312 and whose square $i\\mapsto\\pi(\\pi(i))$ avoids the classical pattern 321. A pattern occurs when three entries in increasing positions have its relative order; the positions need not be consecutive. Set $a_0=1$. Determine an exact enumeration of $a_n$ for all $n$, with no bound on the lengths of decreasing subsequences in $\\pi$.",
+  "why_open": "Archer and Geary gave structural results and lower bounds in section 4; Archer and Bourne explicitly listed the unrestricted enumeration as unknown in section 5. Theorem 4.6 in the later Archer–Bourne paper imposes an additional initial restriction, avoidance of 4321. On 5 December 2026 the proposer released an AI-assisted manuscript claiming a solution, linked below. The public proof claim awaits independent assessment. The catalogue audit found no matching checker target.",
+  "references": [
+    "https://arxiv.org/html/2312.14351v1#S4",
+    "https://arxiv.org/html/2505.05218v3#S5",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/archer-bourne-chains/square-avoids-321.md"
+  ],
+  "fields": [
+    "Combinatorics"
+  ],
+  "authors": [
+    "Kassie Archer",
+    "Aaron Geary"
+  ],
+  "year": 2023,
+  "proposer": "hrishikeshio"
+}

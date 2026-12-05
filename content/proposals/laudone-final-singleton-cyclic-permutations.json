@@ -1,0 +1,19 @@
+{
+  "id": "laudone-final-singleton-cyclic-permutations",
+  "title": "Growth of cyclic reverse-layered permutations with a final singleton",
+  "statement": "For each integer $n\\ge 1$, take a composition $(a_1,\\ldots,a_k)$ of $n$ into positive parts. Form a permutation of $\\{1,\\ldots,n\\}$ by listing the largest $a_1$ values in increasing order, then the next largest $a_2$ values in increasing order, and so on. Let $C_n$ be the number of compositions for which the resulting permutation is a single cycle, and let $A_n$ count those among them with $a_k=1$. Do $A_n$ and $C_n$ have the same exponential growth rate? More strongly, is $\\liminf_{n\\to\\infty}A_n/C_n>0$?",
+  "why_open": "Robert P. Laudone poses both questions explicitly in Question 4.13 (July 2026). His Theorem 4.5 supplies a lower bound on growth, and Huang previously established an upper bound on the total count. On 5 December 2026 the proposer released an AI-assisted manuscript claiming affirmative answers to both questions. It is a public proof claim awaiting independent assessment. A search by source and question found no earlier resolution of both clauses or matching Left to Solve checker target.",
+  "references": [
+    "https://arxiv.org/html/2607.21466v1#S4.SS1",
+    "https://doi.org/10.1016/j.disc.2019.02.011",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/cyclic-composition-growth/laudone-question-4-13.md"
+  ],
+  "fields": [
+    "Combinatorics"
+  ],
+  "authors": [
+    "Robert P. Laudone"
+  ],
+  "year": 2026,
+  "proposer": "hrishikeshio"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "archer-bourne-finite-pattern-chains-in-permutation-powers",
+  "title": "Counting finite pattern restrictions in powers of permutations avoiding 312 and 321",
+  "statement": "Fix a finite list of pairs $(k,\\sigma)$, where $k$ is a positive integer and $\\sigma$ is a finite permutation. For every $n\\ge0$ let $a_n$ count the permutations $\\pi$ of $\\{1,\\ldots,n\\}$ that avoid the classical patterns 312 and 321 and such that $\\pi^k$ avoids $\\sigma$ for each pair. A pattern occurs when an increasing sequence of positions has values in the relative order of the pattern. Powers use composition as maps. Determine a uniform enumeration for all such lists and sizes. In particular, is the ordinary generating series $\\sum_{n\\ge0}a_n z^n$ rational for every finite list, with numerator and denominator obtainable from the list?",
+  "why_open": "Section 5 of Archer and Bourne asks about counts under restrictions at higher powers. The authors describe the rotation-sum decomposition. The trureturing project formalized that decomposition and solved the single 2143 restriction at arbitrary positive powers. The general finite list is the scope proposed here. The linked Lean proof constructs numerator and denominator polynomials for that scope. Independent review of the formulation, proof and priority is requested.",
+  "references": [
+    "https://arxiv.org/html/2505.05218v3#S5",
+    "https://doi.org/10.46298/dmtcs.17199",
+    "https://the-omega-institute.github.io/trureturing-mdbook/Library/Dynamics/archer2026pattern.html",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/archer-bourne-chains/finite-pattern-chains.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/9"
+  ],
+  "fields": [
+    "Combinatorics"
+  ],
+  "authors": [
+    "Kassie Archer",
+    "Noel Bourne"
+  ],
+  "year": 2025,
+  "proposer": "hrishikeshio"
+}

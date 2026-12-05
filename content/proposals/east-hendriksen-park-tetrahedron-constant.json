@@ -1,0 +1,24 @@
+{
+  "id": "east-hendriksen-park-tetrahedron-constant",
+  "title": "The exact leading constant for integer tetrahedra of fixed perimeter",
+  "statement": "For each positive integer $n$ let $t_n$ count congruence classes of nondegenerate tetrahedra in Euclidean three-space with six positive integer edge lengths whose sum is $n$. Is $\\lim_{n\\to\\infty}t_n/n^5=1/229024$? Congruence here includes reflection and arbitrary relabeling of vertices.",
+  "why_open": "East, Hendriksen and Park tentatively proposed the exact denominator 229024 in Conjecture 4.1. They related the labeled and unlabeled counts by orbit counting. Vamshi Jandhyala derived a Feynman integral and gave two numerical estimates that suggest a different value. The proposer has an AI-assisted, kernel-checked disproof for the original congruence classes. The proof shows that the positive denominator exceeds 229024.59. The approximate denominator 229000 in the abstract remains consistent with the bound. No earlier rigorous exclusion was found in the sources checked. Independent review of the statement and priority is requested.",
+  "references": [
+    "https://arxiv.org/pdf/2112.00899#page=12",
+    "https://doi.org/10.1016/j.comgeo.2022.101915",
+    "https://vamshij.com/research/broken-stick-feynman/",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/integer-tetrahedra/perimeter-constant.md",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/2e925e7e217707d31d625fceec98c30f8fc8e612/formalizations/21/TetrahedronExclusion.lean"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Geometry"
+  ],
+  "authors": [
+    "James East",
+    "Michael Hendriksen",
+    "Laurence Park"
+  ],
+  "year": 2021,
+  "proposer": "hrishikeshio"
+}

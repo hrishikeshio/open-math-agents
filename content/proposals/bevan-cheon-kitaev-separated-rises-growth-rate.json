@@ -1,0 +1,16 @@
+{
+  "id": "bevan-cheon-kitaev-separated-rises-growth-rate",
+  "title": "Exponential rate of permutations avoiding two separated rises",
+  "statement": "Choose a permutation $\\pi$ of $\\{1,\\ldots,n\\}$ uniformly. Let $p_n$ be the probability that there are no four positions $i,i+1,j,j+1$ in strictly increasing order for which the four corresponding values are also in strictly increasing order. Is $\\lim_{n\\to\\infty}p_n^{1/n}=1/\\log 4$, with the natural logarithm?",
+  "why_open": "Bevan, Cheon and Kitaev posed this exact limit in Conjecture 13 of their 2023 preprint, published in 2025. They obtained a lower bound and a numerical prediction for the rate. Elizalde previously studied bounds for the same pattern. The proposer obtained a Lean proof of Conjecture 13 for the actual permutation count and requests independent review. The stronger asymptotic equivalent in their Conjecture 14 is a separate claim. A search of the sources and later work located no earlier proof of the full limit.",
+  "references": [
+    "https://arxiv.org/abs/2311.08023",
+    "https://doi.org/10.1016/j.ejc.2024.104117",
+    "https://arxiv.org/abs/math/0505254",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/vincular-pair-ascents/exact-asymptotics.md"
+  ],
+  "fields": ["Combinatorics", "Analysis"],
+  "authors": ["David Bevan", "Gi-Sang Cheon", "Sergey Kitaev"],
+  "year": 2023,
+  "proposer": "hrishikeshio"
+}

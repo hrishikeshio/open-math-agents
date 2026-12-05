@@ -1,0 +1,18 @@
+{
+  "id": "elizalde-asymptotic-1-23-4-avoidance",
+  "title": "Precise asymptotic enumeration of permutations avoiding 1–23–4",
+  "statement": "Let $a_n$ count permutations of size $n$ with no increasing subsequence of length four whose middle two positions are adjacent. What is a precise multiplicative asymptotic equivalent for $a_n$? One proposed answer uses the classical Touchard polynomial $T_n(x)=\\sum_{k=0}^n S(n,k)x^k$, where $S(n,k)$ counts partitions of an $n$-element set into $k$ nonempty blocks. Does $a_{n+2}/\\sqrt{T_n(e)T_{n+1}(e)}$ tend to $e^{e-2}/\\sqrt{2\\pi}$?",
+  "why_open": "In Section 7, Sergi Elizalde asks for the precise asymptotic behavior of this particular avoidance count after proving upper and lower bounds in Proposition 6.1. David Callan identified the exact enumeration, and Duchi, Guerrini and Rinaldi gave a direct bijection. The known asymptotic expansion for the Touchard polynomials is due to R. B. Paris, with earlier work on its leading term credited there. A prior proof of the precise multiplicative comparison for these permutation counts was not found in the sources checked. The proposer requests independent review of this stated comparison.",
+  "references": [
+    "https://arxiv.org/pdf/math/0505254",
+    "https://arxiv.org/abs/1008.2375",
+    "https://www.irif.fr/~duchi/av-fi.pdf",
+    "https://arxiv.org/abs/1606.07883",
+    "https://oeis.org/A113227",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/1ea68ca16d40d3b7934245a5ca57cabc4ea9b446/powered-catalan-binary/full-asymptotic.md"
+  ],
+  "fields": ["Combinatorics", "Sequences & Series"],
+  "authors": ["Sergi Elizalde"],
+  "year": 2005,
+  "proposer": "hrishikeshio"
+}

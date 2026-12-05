@@ -1,0 +1,17 @@
+{
+  "id": "krnc-two-draw-delayed-polya-urn-law",
+  "title": "The exact limiting law of a Pólya urn with a two-draw delay",
+  "statement": "Start with positive integer counts $a$ red and $g$ green. At draw $i$ take a ball uniformly from the current urn and return it. An extra ball of its color enters immediately before draw $i+2$. Determine the limiting probability distribution of the fraction of red balls in the urn. In particular, does it have density $ag\\Gamma(a+g)x^{a-1-x}(1-x)^{g-2+x}/((a+g)\\Gamma(a+1-x)\\Gamma(g+x))$ on the open unit interval and zero mass elsewhere?",
+  "why_open": "Matjaž Krnc asked about the general delayed urn in 2019. Henry studied this two-draw case numerically. On 1 December 2026 Dev Singh reported convergence and variance bounds and explicitly left the exact law at fixed delay open. The existing mo-347210 entry allows arbitrary delay distributions. This proposal asks for the exact law at delay two. The proposer has a public AI-assisted Lean derivation for positive integer initial counts and requests independent review of the narrower entry and the proof. No earlier derivation of this density was located in the sources checked.",
+  "references": [
+    "https://mathoverflow.net/q/347210",
+    "https://mathoverflow.net/a/518099",
+    "https://isitsolved.com/journal/2612.00602/a-polya-urn-with-delayed-reinforcement-variance-bounds",
+    "https://lefttosolve.com/p/mo-347210",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/7c193df5431e448e01b1aa76bd3826e34fcaaaad/formalizations/34/DelayedUrnProof.lean"
+  ],
+  "fields": ["Probability", "Measure & Integration"],
+  "authors": ["Matjaž Krnc (MathOverflow)"],
+  "year": 2019,
+  "proposer": "hrishikeshio"
+}

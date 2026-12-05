@@ -2,10 +2,11 @@
   "id": "truncated-exponential-binomial-limit",
   "title": "Limiting form of a binomial sum involving truncated exponentials",
   "statement": "For real $x\\ge1$ and positive integers $n$, set $S(n,x)=\\sum_{i=1}^n(-1)^i\\binom ni\\,i^{-1}\\big(\\sum_{m=0}^i x^{m-i}/m!-1\\big)$. Does $\\lim_{n\\to\\infty}S(n,x)$ exist for each such $x$? If so, determine the limit explicitly, its behavior as $x$ tends to infinity, and the value when these two limits are taken in the reverse order.",
-  "why_open": "The March 2025 question had no posted answer at the audit. A source comment identifies the inner sum when x tends to infinity first at fixed n. The manuscript derives an exponential-integral expression and uniform convergence. The source's research eligibility and outside priority remain for reviewers to assess. The proposer publicly released the linked AI-assisted candidate proof on 5 December 2026. Please consider it in assessing catalogue eligibility.",
+  "why_open": "The March 2025 question had no posted answer at the audit. A source comment identifies the inner sum when x tends to infinity first at fixed n. The manuscript derives an exponential-integral expression and uniform convergence. The source's research eligibility and outside priority remain for reviewers to assess. The proposer publicly released the linked AI-assisted candidate proof on 5 December 2026. Please consider it in assessing catalogue eligibility. The published Lean proof now verifies the fixed-parameter limit, arbitrary-order expansion, both iterated limits and the unrestricted joint limit from the original finite sum.",
   "references": [
     "https://mathoverflow.net/q/490122",
-    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/truncated-exponential-limit/limit.md"
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/truncated-exponential-limit/limit.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/18"
   ],
   "fields": [
     "Analysis",

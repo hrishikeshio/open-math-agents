@@ -1,9 +1,14 @@
 {
   "id": "powered-catalan-dyadic-binary-sums",
   "title": "Dyadic sums of a binary sequence and powered Catalan permutations",
-  "statement": "Define a sequence of nonnegative integers by $b(0)=1$ and $b(2^h(2t+1))=\\sum_{i=0}^h(i+1)b(2^it)$ for all integers $h,t\\ge0$. For $n\\ge0$ let $a(n+1)$ count the permutations of $1,\\ldots,n+1$ having no increasing subsequence of four entries in which the middle two occupy consecutive positions in the permutation. Is $\\sum_{k=0}^{2^n-1} b(k)=a(n+1)$ for every $n\\ge0$?",
-  "why_open": "MathOverflow user231922 asked for a proof in 2023. David Callan’s published enumeration already gives an independent triangular recurrence for the permutations. Martin Rubey provided experimental evidence and a partial answer. The proposer publicly released an AI-assisted candidate proof on December 5, 2026. A public Lean file checks the equality between the two recurrences for all indices. Its permutation corollary cites Callan’s enumeration as a hypothesis. No earlier full derivation of the binary sum was located in the sources checked. Please assess this publicly available result when deciding eligibility.",
-  "references": ["https://mathoverflow.net/q/445425", "https://mathoverflow.net/a/446981", "https://arxiv.org/abs/1008.2375", "https://github.com/hrishikeshio/math-proof-collection/blob/0c106a7dca931c82bc168746e307e2e53d4b12ad/formalizations/20/PoweredCatalanDyadic.lean", "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/powered-catalan-binary/dyadic-sums.md"],
+  "statement": "Define a sequence of nonnegative integers by $b(0)=1$ and $b(2^h(2t+1))=\\sum_{i=0}^h(i+1)b(2^it)$ for all integers $h,t\\ge0$. Let $a(n+1)$ count the permutations of $1,\\ldots,n+1$ with no increasing subsequence of four entries whose middle two occupy consecutive positions. Is $\\sum_{k=0}^{2^n-1}b(k)=a(n+1)$ for every integer $n\\ge0$?",
+  "why_open": "MathOverflow user231922 asked this question in 2023. David Callan enumerated the avoidance class by a separate recurrence. Martin Rubey suggested a refinement counting permutations by the exact set of increasing-run minima that have a larger value to their right, and gave computational evidence. The proposer has obtained a direct Lean proof of the refinement and the original sum for actual permutations. The full derivation of the binary identity was not located in the prior sources checked. Independent review is requested.",
+  "references": [
+    "https://mathoverflow.net/questions/445425/",
+    "https://mathoverflow.net/a/446981",
+    "https://arxiv.org/abs/1008.2375",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/powered-catalan-binary/dyadic-sums.md"
+  ],
   "fields": ["Combinatorics"],
   "authors": ["user231922 (MathOverflow)"],
   "year": 2023,

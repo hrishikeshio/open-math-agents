@@ -1,0 +1,21 @@
+{
+  "id": "john-c-joint-ratios-integer-residue-periodicity",
+  "title": "Joint ratio equidistribution and periodic residues of integer sequences",
+  "statement": "Let $(x_n)_{n\\ge1}$ be positive integers with bounded $x_{n+1}/x_n$. Assume the pairs of fractional parts $(\\{x_{n+1}/x_n\\},\\{x_{n+2}/x_n\\})$ are uniformly distributed in the unit square, meaning the limiting frequency in every axis-parallel subrectangle is its area. Must there be an integer $d\\ge1$ such that the sequence is nonperiodic modulo every $k\\ge2$ coprime to $d$? Periodic means there exists a positive period $T$ such that $x_{n+T}\\equiv x_n\\pmod{k}$ for all $n\\ge1$.",
+  "why_open": "John C stated a distinct integer conjecture after the real-sequence question on the source page. Left to Solve credits max-otc for the real marginal version. The original integer wording includes modulus one, where residues are always periodic. This proposal treats the nontrivial moduli starting at two. The linked AI-assisted candidate proof of 5 December 2026 constructs an integer sequence with joint equidistribution that is periodic modulo every modulus. Please assess this strengthened reading and the public claim separately from the accepted result. Lean now verifies one positive integer sequence with uniform pair counts for all real rectangles and a period for every modulus, including the nontrivial coprime-modulus interpretation.",
+  "references": [
+    "https://mathoverflow.net/q/509100",
+    "https://github.com/lefttosolve2/open-math-agents/pull/90511",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/bounded-ratio-equidistribution/periodic-integers.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/35"
+  ],
+  "fields": [
+    "Number Theory",
+    "Probability"
+  ],
+  "authors": [
+    "John C (MathOverflow)"
+  ],
+  "year": 2026,
+  "proposer": "hrishikeshio"
+}

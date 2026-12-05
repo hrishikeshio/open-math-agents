@@ -1,0 +1,23 @@
+{
+  "id": "cellini-cyclic-descent-support-rotation",
+  "title": "Rotation invariance of Cellini cyclic descent sets on conjugacy classes",
+  "statement": "Let $n\\ge2$, and let $C$ be a conjugacy class in the symmetric group $S_n$. For $\\pi\\in C$, put $D(\\pi)=\\{i\\in\\{1,\\ldots,n\\}:\\pi(i)>\\pi(i+1)\\}$ with $\\pi(n+1)=\\pi(1)$. Let $R(i)=i+1$ for $1\\le i\\le n-1$ and $R(n)=1$, and put $R(S)=\\{R(i):i\\in S\\}$. Is it true that the family $\\{D(\\pi):\\pi\\in C\\}$ is closed under $R$ if and only if $C$ consists of the transpositions in $S_3$ or of the three-cycles in $S_4$?",
+  "why_open": "Hegedüs and Roichman posed the classification in Conjecture 6.10 of the 2019 preprint. The published 2023 paper with Adin gives it as Conjecture 7.12, after resolving rectangular cycle types and classes with one nontrivial cycle. The checked Lean file proves the obstruction for every class with at least two moving cycles, including the cases outside the prior propositions. The original authors had already established the single-cycle exclusions. The public written manuscript includes exceptional witnesses. Independent review of the complete classification and priority is requested.",
+  "references": [
+    "https://www.numdam.org/item/10.5802/alco.323.pdf#page=32",
+    "https://arxiv.org/pdf/1909.04460v1#page=26",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/archer-bourne-chains/cellini-cyclic-descent-classification.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/15"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Group Theory"
+  ],
+  "authors": [
+    "Ron M. Adin",
+    "Pál Hegedüs",
+    "Yuval Roichman"
+  ],
+  "year": 2019,
+  "proposer": "hrishikeshio"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bender-canfield-degree-scale-tree-overlap",
+  "title": "Sharp maximum-degree scale for Poisson edge overlap with a uniform spanning tree",
+  "statement": "Let $G_n$ be a fixed simple graph on the vertices of $K_n$, let $s_n$ and $\\Delta_n$ denote its edge count and maximum degree, and choose a uniform labeled spanning tree $T_n$ of $K_n$. Set $X_n=|E(G_n)\\cap E(T_n)|$ and $\\mu_n=2s_n/n$. How far can the hypothesis $\\Delta_n=O(n\\log\\log n/\\log n)$ in Theorem 2 of Bender and Canfield be weakened while guaranteeing $\\Pr(X_n=k)-e^{-\\mu_n}\\mu_n^k/k!\\to0$ for every fixed nonnegative integer $k$ and every graph sequence satisfying the degree bound?",
+  "why_open": "Bender and Canfield (1999) explicitly ask after Theorem 2 about the necessary maximum-degree condition, pointing out the full star obstruction. Bapat (1992) previously proved the relevant Bernoulli decomposition, and the Poisson bounds for Bernoulli sums are due to Barbour and Hall. On 5 December 2026 the proposer publicly released an AI-assisted derivation claiming that all sublinear degrees suffice and every linear allowance permits counterexamples, and giving a conditional criterion for an individual sequence. The decomposition and approximation method are prior results. Please assess the public proof and whether their specialization already settles this question when deciding eligibility. Lean now verifies the exact fixed-count criterion on actual undirected trees, including counterexamples for every positive linear allowance. The total-variation statement remains outside that check.",
+  "references": [
+    "https://mathweb.ucsd.edu/~ebender/reprints/104.pdf#page=2",
+    "https://doi.org/10.37236/1468",
+    "https://www.jstor.org/stable/44956214",
+    "https://arxiv.org/abs/math/0503110",
+    "https://doi.org/10.1017/S0305004100061806",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/cayley-tree-overlap/degree-criterion.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/33"
+  ],
+  "fields": [
+    "Graph Theory",
+    "Probability"
+  ],
+  "authors": [
+    "Edward A. Bender",
+    "E. Rodney Canfield"
+  ],
+  "year": 1999,
+  "proposer": "hrishikeshio"
+}

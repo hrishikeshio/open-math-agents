@@ -1,0 +1,17 @@
+{
+  "id": "nagy-odd-period-zero-avoidance",
+  "title": "Nagy’s odd-period zero-avoidance conjecture",
+  "statement": "For integers $k,n\\ge1$, put $p=2k+1$. Consider all $2^{2pn}$ signed unit-step walks on the integers, starting from zero and observed after each pair of steps. Number the observations $1,\\ldots,pn$. Divide them into $n$ consecutive periods of length $p$. A walk violates the rule if it is at zero at any of the last $k+1$ observations of any period. Write $C_m=\\binom{2m}{m}/(m+1)$. Prove or disprove both assertions: exactly $4^{2kn}\\binom{2n}{n}$ walks have no violation, and exactly $4^{2kn}\\,2C_{n-1}$ walks have their first violation in period $n$.",
+  "why_open": "Gábor V. Nagy explicitly states the two assertions in Conjecture 2.20 of his 2014 thesis summary. The distinct even-period conjecture immediately preceding it, Conjecture 2.19, has a proof by Sergey Tarasov. His general periodic generating functions are relevant prior work. On 5 December 2026 the proposer released the linked AI-assisted candidate proof of the odd-period assertions, using a complementary-minor identity. A separate local Lean proof was then kernel-checked for both original counts and both comparison path families. The mathematical submissions have not received independent catalogue review. No separate full proof of Conjecture 2.20 or matching catalogue target was identified in the sources checked. Please assess this existing public claim when deciding whether the problem meets the catalogue’s open-problem rule.",
+  "references": [
+    "https://doktori.bibl.u-szeged.hu/id/eprint/2254/8/tezisfuzet_eng.pdf#page=6",
+    "https://arxiv.org/html/2510.11367v1#S3.SS1.SSS2",
+    "https://doi.org/10.37236/3909",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/6ed6ba6aa3a184993c756a7d3628a245605cc0eb/formalizations/22",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/periodic-zero-avoidance/odd-period.md"
+  ],
+  "fields": ["Combinatorics", "Probability"],
+  "authors": ["Gábor V. Nagy"],
+  "year": 2014,
+  "proposer": "hrishikeshio"
+}

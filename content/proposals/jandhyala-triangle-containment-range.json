@@ -3,9 +3,19 @@
   "title": "Range of the smallest enclosing copy probability over triangles",
   "statement": "For a nondegenerate Euclidean triangle $T$, choose $n$ independent uniformly distributed points of $T$. Among the triangles obtained from $T$ by a positive scaling, a rotation and a translation that contain all the points, minimize the scale. Let $p(T)$ be the limit, as $n$ tends to infinity, of the probability that at least one minimizing triangle is contained in $T$. Is the equilateral triangle a minimizer of $p$, and is the set of values attained by $p(T)$ exactly $[13/48,25/72)$?",
   "why_open": "Conjecture 4 of Vamshi Jandhyala’s version 4 gives both assertions. The author proves a formula for the probability, the equilateral value and the limiting flat-isosceles example. Those endpoint calculations leave the global bounds open in the source. On 5 December 2026 the proposer publicly released an AI-assisted candidate proof of the bounds and the full range. We found no independent full resolution in the sources checked. Please consider that existing claim in assessing eligibility.",
-  "references": ["https://doi.org/10.5281/zenodo.24406642", "https://github.com/jvvk/mathematics/blob/f52fbecf065ff886db58cd2d6d1a3c9e25c2e336/smallest-enclosing-copy/paper/enclosing.tex", "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/enclosing-polygons/triangle-range.md"],
-  "fields": ["Geometry", "Probability"],
-  "authors": ["Vamshi Jandhyala"],
+  "references": [
+    "https://doi.org/10.5281/zenodo.24406642",
+    "https://github.com/jvvk/mathematics/blob/f52fbecf065ff886db58cd2d6d1a3c9e25c2e336/smallest-enclosing-copy/paper/enclosing.tex",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/enclosing-polygons/triangle-range.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/17"
+  ],
+  "fields": [
+    "Geometry",
+    "Probability"
+  ],
+  "authors": [
+    "Vamshi Jandhyala"
+  ],
   "year": 2026,
   "proposer": "hrishikeshio"
 }

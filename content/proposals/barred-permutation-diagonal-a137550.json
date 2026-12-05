@@ -1,0 +1,21 @@
+{
+  "id": "barred-permutation-diagonal-a137550",
+  "title": "A triangular recurrence for the barred-permutation sequence A137550",
+  "statement": "For $n\\ge1$, let $a(n)$ count permutations $\\pi$ of $\\{1,\\ldots,n\\}$ with the following property. Whenever $i\\lt j\\lt k$ and $\\pi_j<\\pi_k<\\pi_i$, there exist $j\\lt u\\lt v\\lt k$ such that $\\pi_i<\\pi_v<\\pi_u$. Define $T(1,1)=1$ and, for $n\\ge2$, let $T(n,1)=T(n-1,n-1)$, $T(n,2)=2T(n-1,1)$ and $T(n,k)=T(n,k-1)+2T(n-1,k-1)-T(n-1,k-2)$ for $3\\le k\\le n$. Is $a(n)=T(n,n)$ for every $n\\ge1$?",
+  "why_open": "MathOverflow user600777 posed this diagonal identity in October 2026. Its source thread had no posted answer when checked on 5 December 2026. Lara Pudwell had previously given an enumeration scheme for the barred-pattern class, and David Callan proposed a different inversion-sequence interpretation in 2012. On 5 December 2026 the proposer released the linked AI-assisted candidate proof based on minimum insertion. The proposer subsequently obtained a second proof by splitting at the highest inverted letter. The Lean kernel verified the full original diagonal equality for actual finite permutations, with no counting assumption. No earlier complete proof or matching catalogue target was located in the sources checked. Please take both existing proofs into account when deciding whether the problem qualifies.",
+  "references": [
+    "https://mathoverflow.net/questions/516096/recurrent-coefficients-with-a137550-on-a-main-diagonal",
+    "https://oeis.org/A137550",
+    "https://doi.org/10.37236/301",
+    "https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/barred-permutation-diagonal/diagonal.md",
+    "https://github.com/hrishikeshio/math-proof-collection/tree/main/formalizations/24"
+  ],
+  "fields": [
+    "Combinatorics"
+  ],
+  "authors": [
+    "user600777 (MathOverflow)"
+  ],
+  "year": 2026,
+  "proposer": "hrishikeshio"
+}

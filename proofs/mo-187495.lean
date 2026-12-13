@@ -1,11 +1,12 @@
 import OMAStatements.S_mo_187495
 
+open LieAlgebra.SpecialLinear
 open scoped TensorProduct
 
-private abbrev sl2C := LieAlgebra.SpecialLinear.sl (Fin 2) ℂ
-private noncomputable def slE : sl2C := LieAlgebra.SpecialLinear.single 0 1 (by decide) 1
-private noncomputable def slF : sl2C := LieAlgebra.SpecialLinear.single 1 0 (by decide) 1
-private noncomputable def slH : sl2C := LieAlgebra.SpecialLinear.singleSubSingle 0 1 1
+private abbrev sl2C := sl (Fin 2) ℂ
+private noncomputable def slE : sl2C := single 0 1 (by decide) 1
+private noncomputable def slF : sl2C := single 1 0 (by decide) 1
+private noncomputable def slH : sl2C := singleSubSingle 0 1 1
 
 private lemma sl2C_decomp (x : sl2C) :
     x = (x.val 0 0) • slH + (x.val 0 1) • slE + (x.val 1 0) • slF := by
@@ -17,26 +18,26 @@ private lemma sl2C_decomp (x : sl2C) :
 
 private lemma sl2C_hh_e : ⁅slH, slE⁆ = (2 : ℂ) • slE := by
   apply Subtype.ext
-  rw [LieAlgebra.SpecialLinear.sl_bracket]
+  rw [sl_bracket]
   ext i j
   fin_cases i <;> fin_cases j <;>
     (simp [slH, slE, Matrix.mul_apply, Fin.sum_univ_two]; try ring)
 
 private lemma sl2C_hh_f : ⁅slH, slF⁆ = -(2 : ℂ) • slF := by
   apply Subtype.ext
-  rw [LieAlgebra.SpecialLinear.sl_bracket]
+  rw [sl_bracket]
   ext i j
   fin_cases i <;> fin_cases j <;>
     (simp [slH, slF, Matrix.mul_apply, Fin.sum_univ_two]; try ring)
 
 private lemma sl2C_he_f : ⁅slE, slF⁆ = slH := by
   apply Subtype.ext
-  rw [LieAlgebra.SpecialLinear.sl_bracket]
+  rw [sl_bracket]
   ext i j
   fin_cases i <;> fin_cases j <;> simp [slH, slE, slF]
 
 private lemma sl2C_isSimple : LieAlgebra.IsSimple ℂ sl2C := by
-  refine ⟨?_, LieAlgebra.SpecialLinear.sl_non_abelian (Fin 2) ℂ (by decide)⟩
+  refine ⟨?_, sl_non_abelian (Fin 2) ℂ (by decide)⟩
   intro I
   by_cases hI : I = ⊥
   · exact .inl hI
@@ -46,15 +47,14 @@ private lemma sl2C_isSimple : LieAlgebra.IsSimple ℂ sl2C := by
       by_contra! hall
       apply hI
       ext y
-      simp only [LieSubmodule.mem_bot]
+      simp
       exact ⟨fun hy => hall y hy, fun hy => hy ▸ I.zero_mem⟩
     have hx_eq := sl2C_decomp x
     have hy1 : ⁅slH, x⁆ ∈ I := I.lie_mem hxI
     have hy2 : ⁅slH, ⁅slH, x⁆⁆ ∈ I := I.lie_mem hy1
     have hy1_eq : ⁅slH, x⁆ = (2 * x.val 0 1) • slE - (2 * x.val 1 0) • slF := by
       conv_lhs => rw [hx_eq]
-      simp only [lie_add, lie_smul, lie_self, smul_zero, zero_add, sl2C_hh_e, sl2C_hh_f,
-        neg_smul, smul_neg, smul_smul]
+      simp [sl2C_hh_e, sl2C_hh_f, smul_smul]
       module
     have hy2_eq : ⁅slH, ⁅slH, x⁆⁆ = (4 * x.val 0 1) • slE + (4 * x.val 1 0) • slF := by
       rw [hy1_eq, lie_sub, lie_smul, lie_smul, sl2C_hh_e, sl2C_hh_f, neg_smul, smul_neg,
@@ -157,7 +157,7 @@ private noncomputable def sl2Omega : (sl2C × sl2C) ⊗[ℂ] (sl2C × sl2C) :=
     TensorProduct.LieModule.map sl2Inr sl2Inl sl2Casimir
 
 private lemma sl2Omega_inv (x : sl2C) : ⁅x, sl2Omega⁆ = 0 := by
-  simp only [sl2Omega, lie_sub, ← LieModuleHom.map_lie, sl2Casimir_inv x, map_zero, sub_self]
+  simp [sl2Omega, ← LieModuleHom.map_lie, sl2Casimir_inv x]
 
 private lemma sl2Omega_mem : sl2Omega ∈ OMA.S_mo_187495.skewSubmodule ℂ sl2C sl2C := by
   dsimp only [OMA.S_mo_187495.skewSubmodule]
@@ -166,8 +166,7 @@ private lemma sl2Omega_mem : sl2Omega ∈ OMA.S_mo_187495.skewSubmodule ℂ sl2C
   · simp [sl2Inl, sl2Inr]
   · simp [sl2Inl, sl2Inr]
   · show ((TensorProduct.comm ℂ (sl2C × sl2C) (sl2C × sl2C) : _ →ₗ[ℂ] _) sl2Omega + sl2Omega) = 0
-    simp only [sl2Omega, sl2Casimir, map_sub, map_add, map_smul,
-      TensorProduct.LieModule.map_tmul, LinearEquiv.coe_coe, TensorProduct.comm_tmul]
+    simp [sl2Omega, sl2Casimir]
     abel
 
 private lemma sl2Omega_ne : sl2Omega ≠ 0 := by
@@ -181,15 +180,13 @@ private lemma sl2Omega_ne : sl2Omega ≠ 0 := by
   let evalAll : (sl2C × sl2C) ⊗[ℂ] (sl2C × sl2C) →ₗ[ℂ] ℂ := TensorProduct.lift (l₁.smulRight l₂)
   have heval_ir : ∀ a b : sl2C, evalAll (sl2Inl a ⊗ₜ[ℂ] sl2Inr b) = a.val 0 0 * b.val 0 0 := by
     intro a b
-    simp only [evalAll, TensorProduct.lift.tmul, LinearMap.smulRight_apply, l₁, l₂,
-      LinearMap.comp_apply, LinearMap.fst_apply]
+    simp [evalAll, l₁, l₂]
     rfl
   have heval_ri : ∀ a b : sl2C, evalAll (sl2Inr a ⊗ₜ[ℂ] sl2Inl b) = 0 := by
     intro a b
     simp [evalAll, l₁, l₂, l, sl2Inl, sl2Inr]
   have hevalω : evalAll sl2Omega = 1 := by
-    simp only [sl2Omega, sl2Casimir, map_sub, map_add, map_smul,
-      TensorProduct.LieModule.map_tmul, heval_ir, heval_ri, smul_eq_mul]
+    simp [sl2Omega, sl2Casimir, heval_ir, heval_ri]
     simp [slH, slE, slF]
   rw [h0, map_zero] at hevalω
   norm_num at hevalω
